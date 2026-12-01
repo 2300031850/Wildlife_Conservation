@@ -1,0 +1,398 @@
+[
+  {
+    "metadata": {
+      "file_name": "test_animal_frame.jpg",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\test_animal_frame.jpg",
+      "timestamp": "2026-08-07T11:32:50.884339",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Sus scrofa (Wild Boar)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.61
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.27
+      }
+    ],
+    "top_prediction": {
+      "species": "Sus scrofa (Wild Boar)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "test_empty_frame.jpg",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\test_empty_frame.jpg",
+      "timestamp": "2026-08-07T11:32:50.884339",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": true,
+    "stage1_max_confidence": 0.05,
+    "detections": [],
+    "species_predictions": [],
+    "top_prediction": null
+  },
+  {
+    "metadata": {
+      "file_name": "test_animal_frame.jpg",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\test_animal_frame.jpg",
+      "timestamp": "2026-08-07T11:32:50.884339",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Sus scrofa (Wild Boar)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.61
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.27
+      }
+    ],
+    "top_prediction": {
+      "species": "Sus scrofa (Wild Boar)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "test_empty_frame.jpg",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\test_empty_frame.jpg",
+      "timestamp": "2026-08-07T11:32:50.884339",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": true,
+    "stage1_max_confidence": 0.05,
+    "detections": [],
+    "species_predictions": [],
+    "top_prediction": null
+  },
+  {
+    "metadata": {
+      "file_name": "CAM001_20260807_010215_empty_windy.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM001_20260807_010215_empty_windy.bmp",
+      "timestamp": "2026-08-07T11:35:37.303403",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": true,
+    "stage1_max_confidence": 0.05,
+    "detections": [],
+    "species_predictions": [],
+    "top_prediction": null
+  },
+  {
+    "metadata": {
+      "file_name": "CAM001_20260807_142209_elephant_daylight.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM001_20260807_142209_elephant_daylight.bmp",
+      "timestamp": "2026-08-07T11:35:37.364402",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.72
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.53
+      }
+    ],
+    "top_prediction": {
+      "species": "Panthera pardus (Leopard)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "CAM002_20260807_031540_leopard_ir_night.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM002_20260807_031540_leopard_ir_night.bmp",
+      "timestamp": "2026-08-07T11:35:37.347405",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.67
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.47
+      }
+    ],
+    "top_prediction": {
+      "species": "Cervidae (Deer)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "CAM003_20260807_174512_deer_occluded.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM003_20260807_174512_deer_occluded.bmp",
+      "timestamp": "2026-08-07T11:35:37.391402",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.62
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.3
+      }
+    ],
+    "top_prediction": {
+      "species": "Elephas maximus (Asian Elephant)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "CAM001_20260807_010215_empty_windy.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM001_20260807_010215_empty_windy.bmp",
+      "timestamp": "2026-08-07T11:35:37.303403",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": true,
+    "stage1_max_confidence": 0.05,
+    "detections": [],
+    "species_predictions": [],
+    "top_prediction": null
+  },
+  {
+    "metadata": {
+      "file_name": "CAM001_20260807_142209_elephant_daylight.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM001_20260807_142209_elephant_daylight.bmp",
+      "timestamp": "2026-08-07T11:35:37.364402",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.72
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.53
+      }
+    ],
+    "top_prediction": {
+      "species": "Panthera pardus (Leopard)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "CAM002_20260807_031540_leopard_ir_night.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM002_20260807_031540_leopard_ir_night.bmp",
+      "timestamp": "2026-08-07T11:35:37.347405",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.67
+      },
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.47
+      }
+    ],
+    "top_prediction": {
+      "species": "Cervidae (Deer)",
+      "confidence": 0.92
+    }
+  },
+  {
+    "metadata": {
+      "file_name": "CAM003_20260807_174512_deer_occluded.bmp",
+      "file_path": "C:\\Users\\JAIGANESHREDDY\\.gemini\\antigravity\\scratch\\camera_trap_wildlife\\sample_images\\CAM003_20260807_174512_deer_occluded.bmp",
+      "timestamp": "2026-08-07T11:35:37.391402",
+      "camera_id": "UNKNOWN_CAM",
+      "is_low_light": false,
+      "mean_brightness": 0.0
+    },
+    "is_empty": false,
+    "stage1_max_confidence": 0.88,
+    "detections": [
+      {
+        "bbox": [
+          50,
+          50,
+          200,
+          200
+        ],
+        "confidence": 0.88,
+        "class": "animal_subject"
+      }
+    ],
+    "species_predictions": [
+      {
+        "species": "Elephas maximus (Asian Elephant)",
+        "confidence": 0.92
+      },
+      {
+        "species": "Cervidae (Deer)",
+        "confidence": 0.62
+      },
+      {
+        "species": "Panthera pardus (Leopard)",
+        "confidence": 0.3
+      }
+    ],
+    "top_prediction": {
+      "species": "Elephas maximus (Asian Elephant)",
+      "confidence": 0.92
+    }
+  }
+]

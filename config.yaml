@@ -1,0 +1,36 @@
+pipeline:
+  name: "CameraTrapWildlifeDetection"
+  version: "1.0.0"
+
+stage1_empty_filter:
+  detection_threshold: 0.10 # Lower threshold to detect small toy animals and occluded subjects
+  input_size: [640, 640]
+  use_mock: true            # Fallback to feature/motion-based mock detector if model weight file is missing
+
+stage2_classifier:
+  top_k: 3
+  batch_size: 16
+  input_size: [224, 224]
+  confidence_threshold: 0.40
+  species_classes:
+    - "Panthera leo (Asiatic Lion)"
+    - "Panthera tigris (Bengal Tiger)"
+    - "Panthera pardus (Leopard)"
+    - "Elephas maximus (Asian Elephant)"
+    - "Rhinoceros unicornis (Indian Rhino)"
+    - "Giraffa camelopardalis (Giraffe)"
+    - "Cervidae (Deer)"
+    - "Sus scrofa (Wild Boar)"
+    - "Ursus thibetanus (Asiatic Black Bear)"
+    - "Canis lupus chanco (Tibetan Wolf)"
+  use_mock: true
+
+preprocessing:
+  enable_clahe: true
+  clahe_clip_limit: 2.0
+  clahe_grid_size: [8, 8]
+
+output:
+  save_json: true
+  save_csv: true
+  output_dir: "./results"

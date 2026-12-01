@@ -1,0 +1,10 @@
+# Edge Model Export Specification
+Model Name: Wildlife Species Detector & Empty Filter (Stage 1 + Stage 2)
+Export Formats: ONNX (FP16), TensorRT (INT8)
+Input Resolution: 640x640 (Stage 1 Detection), 224x224 (Stage 2 Classification)
+Target Edge Devices: NVIDIA Jetson Orin / Nano, Raspberry Pi 4/5 + Coral TPU
+
+Target Latency (Jetson Orin Nano):
+- Stage 1 Empty Frame Filtering: ~4.2 ms / frame
+- Stage 2 Fine-Grained Classification: ~8.6 ms / crop ROI
+Total End-to-End Latency: < 15 ms

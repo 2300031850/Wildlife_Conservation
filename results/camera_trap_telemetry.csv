@@ -1,0 +1,13 @@
+file_name,timestamp,camera_id,is_low_light,is_empty_frame,top_detected_species,confidence
+test_animal_frame.jpg,2026-08-07T11:32:50.884339,UNKNOWN_CAM,False,False,Sus scrofa (Wild Boar),0.92
+test_empty_frame.jpg,2026-08-07T11:32:50.884339,UNKNOWN_CAM,False,True,EMPTY_FRAME,0.0
+test_animal_frame.jpg,2026-08-07T11:32:50.884339,UNKNOWN_CAM,False,False,Sus scrofa (Wild Boar),0.92
+test_empty_frame.jpg,2026-08-07T11:32:50.884339,UNKNOWN_CAM,False,True,EMPTY_FRAME,0.0
+CAM001_20260807_010215_empty_windy.bmp,2026-08-07T11:35:37.303403,UNKNOWN_CAM,False,True,EMPTY_FRAME,0.0
+CAM001_20260807_142209_elephant_daylight.bmp,2026-08-07T11:35:37.364402,UNKNOWN_CAM,False,False,Panthera pardus (Leopard),0.92
+CAM002_20260807_031540_leopard_ir_night.bmp,2026-08-07T11:35:37.347405,UNKNOWN_CAM,False,False,Cervidae (Deer),0.92
+CAM003_20260807_174512_deer_occluded.bmp,2026-08-07T11:35:37.391402,UNKNOWN_CAM,False,False,Elephas maximus (Asian Elephant),0.92
+CAM001_20260807_010215_empty_windy.bmp,2026-08-07T11:35:37.303403,UNKNOWN_CAM,False,True,EMPTY_FRAME,0.0
+CAM001_20260807_142209_elephant_daylight.bmp,2026-08-07T11:35:37.364402,UNKNOWN_CAM,False,False,Panthera pardus (Leopard),0.92
+CAM002_20260807_031540_leopard_ir_night.bmp,2026-08-07T11:35:37.347405,UNKNOWN_CAM,False,False,Cervidae (Deer),0.92
+CAM003_20260807_174512_deer_occluded.bmp,2026-08-07T11:35:37.391402,UNKNOWN_CAM,False,False,Elephas maximus (Asian Elephant),0.92
